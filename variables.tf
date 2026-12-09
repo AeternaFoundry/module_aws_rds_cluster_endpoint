@@ -29,7 +29,7 @@ EOT
         contains(["READER", "ANY"], v.custom_endpoint_type)
       )
     ])
-    error_message = "must be one of: READER, ANY"
+    error_message = "must be one of: \"READER\", \"ANY\""
   }
   # Note: 8 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
